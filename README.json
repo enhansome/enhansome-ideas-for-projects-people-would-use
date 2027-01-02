@@ -19,7 +19,7 @@
             "open_issues": 12,
             "owner": "code-arman",
             "repo": "Cleanify",
-            "stars": 72,
+            "stars": 71,
             "topics": []
           },
           "first_seen": "2026-08-28T12:59:49.771Z"
@@ -80,7 +80,7 @@
                     "open_issues": 1,
                     "owner": "adityasaravana",
                     "repo": "Tuneder",
-                    "stars": 22,
+                    "stars": 21,
                     "topics": [
                       "applemusic",
                       "applemusicapi",
@@ -222,7 +222,7 @@
                     "open_issues": 12,
                     "owner": "code-arman",
                     "repo": "Cleanify",
-                    "stars": 72,
+                    "stars": 71,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:59:49.771Z"
@@ -250,7 +250,7 @@
                     "open_issues": 0,
                     "owner": "adityasaravana",
                     "repo": "Pitchpin",
-                    "stars": 1,
+                    "stars": 2,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:59:49.771Z"
@@ -452,7 +452,7 @@
                 "open_issues": 35,
                 "owner": "MetaMask",
                 "repo": "eth-sig-util",
-                "stars": 586,
+                "stars": 585,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:59:49.771Z"
@@ -473,7 +473,7 @@
                 "open_issues": 20,
                 "owner": "stealthdrop",
                 "repo": "stealthdrop",
-                "stars": 360,
+                "stars": 361,
                 "topics": [
                   "ethereum",
                   "zero-knowledge",
@@ -498,7 +498,7 @@
                 "open_issues": 29,
                 "owner": "zkemail",
                 "repo": "email-wallet",
-                "stars": 182,
+                "stars": 181,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:59:49.771Z"
@@ -540,7 +540,7 @@
                 "open_issues": 0,
                 "owner": "holonym-foundation",
                 "repo": "vole-zk-prover",
-                "stars": 37,
+                "stars": 38,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:59:49.771Z"
@@ -681,7 +681,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T22:52:42.137Z",
+    "last_updated": "2027-01-02T08:06:46.779Z",
     "original_repository_info": {
       "archived": false,
       "description": "Every time I have an idea, I write it down. These are a collection of my top software ideas -- problems I think enough people have that don't have solutions. I expect you can reach a decent userbase if marketed correctly, as I am surely not the only one with these problems.",
@@ -690,10 +690,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-09-09T22:07:36Z",
-      "open_issues": 19,
+      "open_issues": 21,
       "owner": "Divide-By-0",
       "repo": "ideas-for-projects-people-would-use",
-      "stars": 2241,
+      "stars": 2244,
       "topics": [
         "awesome",
         "awesome-list",
